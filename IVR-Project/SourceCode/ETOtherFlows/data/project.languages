@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<ProjectLanguages>
+    <language asr="am-am" localization="am-am" localizationVersion="3.0.1" name="amharic" stdPhrasesInstalled="true" stdPhrasesLocation="LOCAL" tts="am-am"/>
+    <language asr="en-cu" localization="en-cu" localizationVersion="3.0.1" name="custenglish" stdPhrasesInstalled="true" stdPhrasesLocation="LOCAL" tts="en-cu"/>
+    <language asr="en-us" localization="en-us" localizationVersion="3.1.2" name="english" stdPhrasesInstalled="true" stdPhrasesLocation="LOCAL" tts="en-us"/>
+    <language asr="en-so" localization="en-so" localizationVersion="3.0.1" name="somali" stdPhrasesInstalled="true" stdPhrasesLocation="LOCAL" tts="en-so"/>
+    <language asr="en-tg" localization="en-tg" localizationVersion="3.0.1" name="tigrigna" stdPhrasesInstalled="true" stdPhrasesLocation="LOCAL" tts="en-tg"/>
+    <language asr="et-or" localization="et-or" localizationVersion="3.0.1" name="oromiffa" stdPhrasesInstalled="true" stdPhrasesLocation="LOCAL" tts="et-or"/>
+</ProjectLanguages>

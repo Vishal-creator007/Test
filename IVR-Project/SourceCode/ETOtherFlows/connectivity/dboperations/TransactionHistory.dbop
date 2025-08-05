@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<DbOp version="1.0">
+    <Datasource name="ETDB"/>
+    <DbObject name="dbo.transaction_history" returntype="-1" selectall="false" type="table">
+        <DbObjectParam datatype="12" field="APPNAME" function="" name="str_app_name" sqltype="" tablename="transaction_history" type="" typename="VARCHAR" variable="dbInsertCallHistory"/>
+        <DbObjectParam datatype="12" field="UCID" function="" name="str_ucid" sqltype="" tablename="transaction_history" type="" typename="VARCHAR" variable="dbInsertCallHistory"/>
+        <DbObjectParam datatype="93" field="STARTTIME" function="" name="dt_start_time" sqltype="" tablename="transaction_history" type="" typename="TIMESTAMP" variable="dbinsertTransactionHistory"/>
+        <DbObjectParam datatype="93" field="ENDTIME" function="" name="dt_end_time" sqltype="" tablename="transaction_history" type="" typename="TIMESTAMP" variable="dbinsertTransactionHistory"/>
+        <DbObjectParam datatype="12" field="DURATION" function="" name="str_response_duration" sqltype="" tablename="transaction_history" type="" typename="VARCHAR" variable="dbinsertTransactionHistory"/>
+        <DbObjectParam datatype="12" field="SERVICENAME" function="" name="str_service_name" sqltype="" tablename="transaction_history" type="" typename="VARCHAR" variable="dbinsertTransactionHistory"/>
+        <DbObjectParam datatype="12" field="SERVICEURL" function="" name="str_service_url" sqltype="" tablename="transaction_history" type="" typename="VARCHAR" variable="dbinsertTransactionHistory"/>
+        <DbObjectParam datatype="12" field="REQUEST" function="" name="str_request" sqltype="" tablename="transaction_history" type="" typename="VARCHAR" variable="dbinsertTransactionHistory"/>
+        <DbObjectParam datatype="12" field="RESPONSE" function="" name="str_response" sqltype="" tablename="transaction_history" type="" typename="VARCHAR" variable="dbinsertTransactionHistory"/>
+        <DbObjectParam datatype="12" field="RESPONSECODE" function="" name="str_response_code" sqltype="" tablename="transaction_history" type="" typename="VARCHAR" variable="dbinsertTransactionHistory"/>
+        <DbObjectParam datatype="12" field="RESPONSEMESSAGE" function="" name="str_response_msg" sqltype="" tablename="transaction_history" type="" typename="VARCHAR" variable="dbinsertTransactionHistory"/>
+        <DbObjectParam datatype="12" field="STATUS" function="" name="str_status" sqltype="" tablename="transaction_history" type="" typename="VARCHAR" variable="dbinsertTransactionHistory"/>
+    </DbObject>
+    <Operation name="Add"/>
+    <Clause>
+        <Where/>
+    </Clause>
+    <Clause>
+        <Order/>
+    </Clause>
+    <SQLQuery>INSERT INTO dbo.transaction_history ( str_app_name, str_ucid, dt_start_time, dt_end_time, str_response_duration, str_service_name, str_service_url, str_request, str_response, str_response_code, str_response_msg, str_status ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ? )</SQLQuery>
+</DbOp>

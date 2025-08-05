@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<AppFlowDoc>
+    <ApplicationFlow nextObjectId="57" package="flow.subflow.sf_Retry" version="5.0">
+        <FlowGraph>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.SubReturn" id="48" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="311"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="18"/>
+                <Property name="Name" value="Repeat"/>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.SubEntry" id="1" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="40"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="94"/>
+                <Property name="Name" value="Begin"/>
+                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.SubEntry" id="2" version="1.2">
+                    <ItemProperties/>
+                    <ChildItems>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.GoTo" id="3" version="1.2">
+                            <ItemProperties>
+                                <Property name="LinkedNodeID" value="4"/>
+                                <Property name="Name" value="Start"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                    </ChildItems>
+                </FlowItem>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.SubReturn" id="50" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="378"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="17"/>
+                <Property name="Name" value="TriesExceed"/>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.Data" id="4" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="168"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="94"/>
+                <Property name="Name" value="CheckRetry"/>
+                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Data" id="5" version="1.2">
+                    <ItemProperties/>
+                    <ChildItems>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.LocalVariables" id="6" version="1.2">
+                            <ItemProperties>
+                                <Property name="Name" value="LocalVariables"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Trace" id="9" version="1.2">
+                            <ItemProperties>
+                                <Property name="trace.varId" value="DynamicMenu"/>
+                                <Property name="trace.text" value="******* RETRY CUMULATIVE FLAG ****"/>
+                                <Property name="trace.priority" value="info"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Trace" id="10" version="1.2">
+                            <ItemProperties>
+                                <Property name="trace.varId" value="Retry"/>
+                                <Property name="trace.text" value="*********DD SESSION VARIABLE RETRY******"/>
+                                <Property name="trace.fieldId" value="currentTry"/>
+                                <Property name="trace.priority" value="info"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Assignment" id="11" version="1.2">
+                            <ItemProperties>
+                                <Property name="sourceFieldId" value="Retry"/>
+                                <Property name="destVarId" value="Retry"/>
+                                <Property name="sourceVarId" value="DynamicMenu"/>
+                                <Property name="destFieldId" value="maxTries"/>
+                                <Property name="type" value="assign"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Assignment" id="12" version="1.2">
+                            <ItemProperties>
+                                <Property name="sourceFieldId" value="MaxNoInputTries"/>
+                                <Property name="destVarId" value="Retry"/>
+                                <Property name="sourceVarId" value="Config"/>
+                                <Property name="destFieldId" value="maxNITries"/>
+                                <Property name="type" value="assign"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Assignment" id="13" version="1.2">
+                            <ItemProperties>
+                                <Property name="sourceFieldId" value="MaxNoMatchTries"/>
+                                <Property name="destVarId" value="Retry"/>
+                                <Property name="sourceVarId" value="Config"/>
+                                <Property name="destFieldId" value="maxNMTries"/>
+                                <Property name="type" value="assign"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.IfCondition" id="14" version="1.2">
+                            <ItemProperties>
+                                <Property name="Operator" value="EqualsIgnoreCase"/>
+                                <Property name="LeftOperandID" value="Config"/>
+                                <Property name="LeftOperandFieldID" value="RetryCumulativeFlag"/>
+                                <Property name="RightConstOperand" value="ON"/>
+                            </ItemProperties>
+                            <ChildItems>
+                                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.IfCondition" id="15" version="1.2">
+                                    <ItemProperties>
+                                        <Property name="Operator" value="EqualsIgnoreCase"/>
+                                        <Property name="LeftOperandID" value="Retry"/>
+                                        <Property name="LeftOperandFieldID" value="eventType"/>
+                                        <Property name="RightConstOperand" value="NOINPUT"/>
+                                    </ItemProperties>
+                                    <ChildItems>
+                                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Assignment" id="16" version="1.2">
+                                            <ItemProperties>
+                                                <Property name="destVarId" value="Retry"/>
+                                                <Property name="destFieldId" value="currentNiTry"/>
+                                                <Property name="type" value="increment"/>
+                                            </ItemProperties>
+                                            <ChildItems/>
+                                        </FlowItem>
+                                    </ChildItems>
+                                </FlowItem>
+                                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.ElseCondition" id="17" version="1.2">
+                                    <ItemProperties/>
+                                    <ChildItems>
+                                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Assignment" id="18" version="1.2">
+                                            <ItemProperties>
+                                                <Property name="destVarId" value="Retry"/>
+                                                <Property name="destFieldId" value="currentNmTry"/>
+                                                <Property name="type" value="increment"/>
+                                            </ItemProperties>
+                                            <ChildItems/>
+                                        </FlowItem>
+                                    </ChildItems>
+                                </FlowItem>
+                                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Assignment" id="19" version="1.2">
+                                    <ItemProperties>
+                                        <Property name="op1FieldId" value="currentNiTry"/>
+                                        <Property name="op1VarId" value="Retry"/>
+                                        <Property name="op2FieldId" value="currentNmTry"/>
+                                        <Property name="op2VarId" value="Retry"/>
+                                        <Property name="destVarId" value="Retry"/>
+                                        <Property name="destFieldId" value="currentTry"/>
+                                        <Property name="type" value="add"/>
+                                    </ItemProperties>
+                                    <ChildItems/>
+                                </FlowItem>
+                                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.IfCondition" id="20" version="1.2">
+                                    <ItemProperties>
+                                        <Property name="Operator" value="&gt;"/>
+                                        <Property name="LeftOperandID" value="Retry"/>
+                                        <Property name="RightVarOperandFieldID" value="maxTries"/>
+                                        <Property name="LeftOperandFieldID" value="currentTry"/>
+                                        <Property name="RightVarOperandID" value="Retry"/>
+                                    </ItemProperties>
+                                    <ChildItems>
+                                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Assignment" id="22" version="1.2">
+                                            <ItemProperties>
+                                                <Property name="destVarId" value="Retry"/>
+                                                <Property name="destFieldId" value="OutEventType"/>
+                                                <Property name="type" value="assign"/>
+                                                <Property name="sourceConstant" value="EXCEED"/>
+                                            </ItemProperties>
+                                            <ChildItems/>
+                                        </FlowItem>
+                                    </ChildItems>
+                                </FlowItem>
+                                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.ElseCondition" id="23" version="1.2">
+                                    <ItemProperties/>
+                                    <ChildItems>
+                                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Assignment" id="24" version="1.2">
+                                            <ItemProperties>
+                                                <Property name="destVarId" value="Retry"/>
+                                                <Property name="destFieldId" value="OutEventType"/>
+                                                <Property name="type" value="assign"/>
+                                                <Property name="sourceConstant" value="REPEAT"/>
+                                            </ItemProperties>
+                                            <ChildItems/>
+                                        </FlowItem>
+                                    </ChildItems>
+                                </FlowItem>
+                            </ChildItems>
+                        </FlowItem>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.ElseCondition" id="25" version="1.2">
+                            <ItemProperties/>
+                            <ChildItems>
+                                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.IfCondition" id="26" version="1.2">
+                                    <ItemProperties>
+                                        <Property name="Operator" value="EqualsIgnoreCase"/>
+                                        <Property name="LeftOperandID" value="Retry"/>
+                                        <Property name="LeftOperandFieldID" value="eventType"/>
+                                        <Property name="RightConstOperand" value="NOINPUT"/>
+                                    </ItemProperties>
+                                    <ChildItems>
+                                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Assignment" id="27" version="1.2">
+                                            <ItemProperties>
+                                                <Property name="destVarId" value="Retry"/>
+                                                <Property name="destFieldId" value="currentNiTry"/>
+                                                <Property name="type" value="increment"/>
+                                            </ItemProperties>
+                                            <ChildItems/>
+                                        </FlowItem>
+                                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.IfCondition" id="28" version="1.2">
+                                            <ItemProperties>
+                                                <Property name="Operator" value="&gt;"/>
+                                                <Property name="LeftOperandID" value="Retry"/>
+                                                <Property name="RightVarOperandFieldID" value="maxNITries"/>
+                                                <Property name="LeftOperandFieldID" value="currentNiTry"/>
+                                                <Property name="RightVarOperandID" value="Retry"/>
+                                            </ItemProperties>
+                                            <ChildItems>
+                                                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Assignment" id="29" version="1.2">
+                                                    <ItemProperties>
+                                                        <Property name="destVarId" value="Retry"/>
+                                                        <Property name="destFieldId" value="OutEventType"/>
+                                                        <Property name="type" value="assign"/>
+                                                        <Property name="sourceConstant" value="EXCEED"/>
+                                                    </ItemProperties>
+                                                    <ChildItems/>
+                                                </FlowItem>
+                                            </ChildItems>
+                                        </FlowItem>
+                                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.ElseCondition" id="30" version="1.2">
+                                            <ItemProperties/>
+                                            <ChildItems>
+                                                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Assignment" id="31" version="1.2">
+                                                    <ItemProperties>
+                                                        <Property name="destVarId" value="Retry"/>
+                                                        <Property name="destFieldId" value="OutEventType"/>
+                                                        <Property name="type" value="assign"/>
+                                                        <Property name="sourceConstant" value="REPEAT"/>
+                                                    </ItemProperties>
+                                                    <ChildItems/>
+                                                </FlowItem>
+                                            </ChildItems>
+                                        </FlowItem>
+                                    </ChildItems>
+                                </FlowItem>
+                                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.ElseCondition" id="32" version="1.2">
+                                    <ItemProperties/>
+                                    <ChildItems>
+                                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Assignment" id="33" version="1.2">
+                                            <ItemProperties>
+                                                <Property name="destVarId" value="Retry"/>
+                                                <Property name="destFieldId" value="currentNmTry"/>
+                                                <Property name="type" value="increment"/>
+                                            </ItemProperties>
+                                            <ChildItems/>
+                                        </FlowItem>
+                                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.IfCondition" id="34" version="1.2">
+                                            <ItemProperties>
+                                                <Property name="Operator" value="&gt;"/>
+                                                <Property name="LeftOperandID" value="Retry"/>
+                                                <Property name="RightVarOperandFieldID" value="maxNMTries"/>
+                                                <Property name="LeftOperandFieldID" value="currentNmTry"/>
+                                                <Property name="RightVarOperandID" value="Retry"/>
+                                            </ItemProperties>
+                                            <ChildItems>
+                                                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Assignment" id="35" version="1.2">
+                                                    <ItemProperties>
+                                                        <Property name="destVarId" value="Retry"/>
+                                                        <Property name="destFieldId" value="OutEventType"/>
+                                                        <Property name="type" value="assign"/>
+                                                        <Property name="sourceConstant" value="EXCEED"/>
+                                                    </ItemProperties>
+                                                    <ChildItems/>
+                                                </FlowItem>
+                                            </ChildItems>
+                                        </FlowItem>
+                                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.ElseCondition" id="36" version="1.2">
+                                            <ItemProperties/>
+                                            <ChildItems>
+                                                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Assignment" id="37" version="1.2">
+                                                    <ItemProperties>
+                                                        <Property name="destVarId" value="Retry"/>
+                                                        <Property name="destFieldId" value="OutEventType"/>
+                                                        <Property name="type" value="assign"/>
+                                                        <Property name="sourceConstant" value="REPEAT"/>
+                                                    </ItemProperties>
+                                                    <ChildItems/>
+                                                </FlowItem>
+                                            </ChildItems>
+                                        </FlowItem>
+                                    </ChildItems>
+                                </FlowItem>
+                            </ChildItems>
+                        </FlowItem>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Next" id="38" version="1.2">
+                            <ItemProperties>
+                                <Property name="LinkedNodeID" value="39"/>
+                                <Property name="Name" value="Default"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                    </ChildItems>
+                </FlowItem>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.SymbolicNode" id="54" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="301"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="247"/>
+                <Property name="ReferencedNodeID" value="50"/>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.Form" id="39" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="374"/>
+                <Property name="FlowNodeEditPart.WidgetIcon" value="announce.gif"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="94"/>
+                <Property name="Name" value="Prmpt_RetryMsg"/>
+                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Form" id="40" version="1.2">
+                    <ItemProperties/>
+                    <ChildItems>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Prompt" id="41" version="1.2">
+                            <ItemProperties>
+                                <Property name="Name" value="PlayRetryMessage"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Submit" id="42" version="1.2">
+                            <ItemProperties/>
+                            <ChildItems/>
+                        </FlowItem>
+                    </ChildItems>
+                </FlowItem>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.SymbolicNode" id="56" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="245"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="261"/>
+                <Property name="ReferencedNodeID" value="48"/>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.Data" id="44" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="73"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="247"/>
+                <Property name="Name" value="RetryEval"/>
+                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Data" id="45" version="1.2">
+                    <ItemProperties/>
+                    <ChildItems>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.LocalVariables" id="46" version="1.2">
+                            <ItemProperties>
+                                <Property name="Name" value="LocalVariables"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.IfCondition" id="51" version="1.2">
+                            <ItemProperties>
+                                <Property name="Operator" value="EqualsIgnoreCase"/>
+                                <Property name="LeftOperandID" value="Retry"/>
+                                <Property name="LeftOperandFieldID" value="OutEventType"/>
+                                <Property name="RightConstOperand" value="EXCEED"/>
+                            </ItemProperties>
+                            <ChildItems>
+                                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Next" id="52" version="1.2">
+                                    <ItemProperties>
+                                        <Property name="LinkedNodeID" value="54"/>
+                                        <Property name="Name" value="Exceed"/>
+                                    </ItemProperties>
+                                    <ChildItems/>
+                                </FlowItem>
+                            </ChildItems>
+                        </FlowItem>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.ElseCondition" id="53" version="1.2">
+                            <ItemProperties/>
+                            <ChildItems>
+                                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Next" id="47" version="1.2">
+                                    <ItemProperties>
+                                        <Property name="LinkedNodeID" value="56"/>
+                                        <Property name="Name" value="Repeat"/>
+                                    </ItemProperties>
+                                    <ChildItems/>
+                                </FlowItem>
+                            </ChildItems>
+                        </FlowItem>
+                    </ChildItems>
+                </FlowItem>
+            </FlowNode>
+            <NodeConnection id="8" version="1.2">
+                <SourceNode id="1"/>
+                <TargetNode id="4"/>
+                <Property name="Connection.SourceObjectID" value="3"/>
+                <Property name="Connection.TargetObjectID" value="4"/>
+            </NodeConnection>
+            <NodeConnection id="43" version="1.2">
+                <SourceNode id="4"/>
+                <TargetNode id="39"/>
+                <Property name="Connection.SourceObjectID" value="38"/>
+                <Property name="Connection.TargetObjectID" value="39"/>
+            </NodeConnection>
+            <NodeConnection id="55" version="1.2">
+                <SourceNode id="44"/>
+                <TargetNode id="54"/>
+                <Property name="Connection.SourceObjectID" value="52"/>
+                <Property name="Connection.TargetObjectID" value="54"/>
+            </NodeConnection>
+            <NodeConnection id="57" version="1.2">
+                <SourceNode id="44"/>
+                <TargetNode id="56"/>
+                <Property name="Connection.SourceObjectID" value="47"/>
+                <Property name="Connection.TargetObjectID" value="56"/>
+            </NodeConnection>
+        </FlowGraph>
+        <ProjectEventTypes/>
+    </ApplicationFlow>
+</AppFlowDoc>

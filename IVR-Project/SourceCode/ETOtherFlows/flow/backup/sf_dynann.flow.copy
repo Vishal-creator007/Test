@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<AppFlowDoc>
+    <ApplicationFlow nextObjectId="56" package="flow.subflow.sf_dynann" version="5.0">
+        <FlowGraph>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.SubEntry" id="1" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="51"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="123"/>
+                <Property name="Name" value="Begin"/>
+                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.SubEntry" id="2" version="1.2">
+                    <ItemProperties/>
+                    <ChildItems>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.GoTo" id="3" version="1.2">
+                            <ItemProperties>
+                                <Property name="LinkedNodeID" value="6"/>
+                                <Property name="Name" value="Start"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                    </ChildItems>
+                </FlowItem>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.SubReturn" id="4" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="194"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="14"/>
+                <Property name="Name" value="RTAnnDisc"/>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.Data" id="6" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="218"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="123"/>
+                <Property name="Name" value="GetDynamicAnn"/>
+                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Data" id="7" version="1.2">
+                    <ItemProperties/>
+                    <ChildItems>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.LocalVariables" id="8" version="1.2">
+                            <ItemProperties>
+                                <Property name="Name" value="LocalVariables"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Assignment" id="54" version="1.2">
+                            <ItemProperties>
+                                <Property name="destVarId" value="dbInsertCallHistory"/>
+                                <Property name="destFieldId" value="MENU_ID"/>
+                                <Property name="type" value="concatenate"/>
+                                <Property name="sourceConstant" value=":"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Assignment" id="55" version="1.2">
+                            <ItemProperties>
+                                <Property name="sourceFieldId" value="MenuDescription"/>
+                                <Property name="destVarId" value="dbInsertCallHistory"/>
+                                <Property name="sourceVarId" value="DynamicMenu"/>
+                                <Property name="destFieldId" value="MENU_ID"/>
+                                <Property name="type" value="concatenate"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Assignment" id="56" version="1.2">
+                            <ItemProperties>
+                                <Property name="sourceFieldId" value="MenuDescription"/>
+                                <Property name="destVarId" value="dbInsertCallHistory"/>
+                                <Property name="sourceVarId" value="DynamicMenu"/>
+                                <Property name="destFieldId" value="EXIT_LOCATION"/>
+                                <Property name="type" value="assign"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Next" id="9" version="1.2">
+                            <ItemProperties>
+                                <Property name="LinkedNodeID" value="13"/>
+                                <Property name="Name" value="Default"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                    </ChildItems>
+                </FlowItem>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.SymbolicNode" id="38" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="736"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="253"/>
+                <Property name="ReferencedNodeID" value="50"/>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.SymbolicNode" id="40" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="676"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="267"/>
+                <Property name="ReferencedNodeID" value="51"/>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.SymbolicNode" id="42" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="624"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="282"/>
+                <Property name="ReferencedNodeID" value="53"/>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.SymbolicNode" id="11" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="712"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="124"/>
+                <Property name="ReferencedNodeID" value="19"/>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.SymbolicNode" id="44" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="553"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="297"/>
+                <Property name="ReferencedNodeID" value="52"/>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.Form" id="13" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="451"/>
+                <Property name="FlowNodeEditPart.WidgetIcon" value="announce.gif"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="124"/>
+                <Property name="Name" value="PromptDynamicAnn"/>
+                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Form" id="14" version="1.2">
+                    <ItemProperties/>
+                    <ChildItems>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Prompt" id="15" version="1.2">
+                            <ItemProperties>
+                                <Property name="Name" value="PlayDynamicAnn"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Submit" id="16" version="1.2">
+                            <ItemProperties>
+                                <Property name="LinkedNodeID" value="11"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                    </ChildItems>
+                </FlowItem>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.SymbolicNode" id="46" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="495"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="312"/>
+                <Property name="ReferencedNodeID" value="6"/>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.SymbolicNode" id="48" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="432"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="326"/>
+                <Property name="ReferencedNodeID" value="4"/>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.SubReturn" id="50" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="402"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="24"/>
+                <Property name="Name" value="RTAnnSubflow"/>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.Data" id="19" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="56"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="252"/>
+                <Property name="Name" value="CheckDynAnnNextNode"/>
+                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Data" id="20" version="1.2">
+                    <ItemProperties/>
+                    <ChildItems>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.LocalVariables" id="21" version="1.2">
+                            <ItemProperties>
+                                <Property name="Name" value="LocalVariables"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Trace" id="23" version="1.2">
+                            <ItemProperties>
+                                <Property name="trace.varId" value="NextKeyword"/>
+                                <Property name="trace.text" value="*** NEXT KEYWORD ****"/>
+                                <Property name="trace.priority" value="info"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Trace" id="24" version="1.2">
+                            <ItemProperties>
+                                <Property name="trace.varId" value="NextNode"/>
+                                <Property name="trace.text" value="**** NEXT  NODE ****"/>
+                                <Property name="trace.priority" value="info"/>
+                            </ItemProperties>
+                            <ChildItems/>
+                        </FlowItem>
+                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.SwitchItem" id="25" version="1.2">
+                            <ItemProperties>
+                                <Property name="switch.var" value="NextKeyword"/>
+                            </ItemProperties>
+                            <ChildItems>
+                                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.SwitchCase" id="26" version="1.2">
+                                    <ItemProperties>
+                                        <Property name="case.field" value="SF"/>
+                                        <Property name="case.var" value="NextKeyWordKeys"/>
+                                    </ItemProperties>
+                                    <ChildItems>
+                                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Next" id="27" version="1.2">
+                                            <ItemProperties>
+                                                <Property name="LinkedNodeID" value="38"/>
+                                                <Property name="Name" value="SubFlow"/>
+                                            </ItemProperties>
+                                            <ChildItems/>
+                                        </FlowItem>
+                                    </ChildItems>
+                                </FlowItem>
+                                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.SwitchCase" id="28" version="1.2">
+                                    <ItemProperties>
+                                        <Property name="case.field" value="NM"/>
+                                        <Property name="case.var" value="NextKeyWordKeys"/>
+                                    </ItemProperties>
+                                    <ChildItems>
+                                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Next" id="29" version="1.2">
+                                            <ItemProperties>
+                                                <Property name="LinkedNodeID" value="40"/>
+                                                <Property name="Name" value="Menu"/>
+                                            </ItemProperties>
+                                            <ChildItems/>
+                                        </FlowItem>
+                                    </ChildItems>
+                                </FlowItem>
+                                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.SwitchCase" id="30" version="1.2">
+                                    <ItemProperties>
+                                        <Property name="case.field" value="AT"/>
+                                        <Property name="case.var" value="NextKeyWordKeys"/>
+                                    </ItemProperties>
+                                    <ChildItems>
+                                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Next" id="31" version="1.2">
+                                            <ItemProperties>
+                                                <Property name="LinkedNodeID" value="42"/>
+                                                <Property name="Name" value="AgentTransfer"/>
+                                            </ItemProperties>
+                                            <ChildItems/>
+                                        </FlowItem>
+                                    </ChildItems>
+                                </FlowItem>
+                                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.SwitchCase" id="32" version="1.2">
+                                    <ItemProperties>
+                                        <Property name="case.field" value="API"/>
+                                        <Property name="case.var" value="NextKeyWordKeys"/>
+                                    </ItemProperties>
+                                    <ChildItems>
+                                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Next" id="33" version="1.2">
+                                            <ItemProperties>
+                                                <Property name="LinkedNodeID" value="44"/>
+                                                <Property name="Name" value="API"/>
+                                            </ItemProperties>
+                                            <ChildItems/>
+                                        </FlowItem>
+                                    </ChildItems>
+                                </FlowItem>
+                                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.SwitchCase" id="34" version="1.2">
+                                    <ItemProperties>
+                                        <Property name="case.field" value="ANN"/>
+                                        <Property name="case.var" value="NextKeyWordKeys"/>
+                                    </ItemProperties>
+                                    <ChildItems>
+                                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Next" id="35" version="1.2">
+                                            <ItemProperties>
+                                                <Property name="LinkedNodeID" value="46"/>
+                                                <Property name="Name" value="Announcement"/>
+                                            </ItemProperties>
+                                            <ChildItems/>
+                                        </FlowItem>
+                                    </ChildItems>
+                                </FlowItem>
+                                <FlowItem class="com.avaya.sce.callflow.internal.flowitem.SwitchDefault" id="36" version="1.2">
+                                    <ItemProperties/>
+                                    <ChildItems>
+                                        <FlowItem class="com.avaya.sce.callflow.internal.flowitem.Next" id="37" version="1.2">
+                                            <ItemProperties>
+                                                <Property name="LinkedNodeID" value="48"/>
+                                                <Property name="Name" value="Disconnect"/>
+                                            </ItemProperties>
+                                            <ChildItems/>
+                                        </FlowItem>
+                                    </ChildItems>
+                                </FlowItem>
+                            </ChildItems>
+                        </FlowItem>
+                    </ChildItems>
+                </FlowItem>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.SubReturn" id="51" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="558"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="26"/>
+                <Property name="Name" value="RTAnnMenu"/>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.SubReturn" id="52" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="695"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="40"/>
+                <Property name="Name" value="RTAnnAPI"/>
+            </FlowNode>
+            <FlowNode class="com.avaya.sce.callflow.internal.appflow.SubReturn" id="53" version="3.1">
+                <Property name="FlowNodeEditPart.WidgetX" value="846"/>
+                <Property name="FlowNodeEditPart.WidgetY" value="46"/>
+                <Property name="Name" value="RTAnnAgentTransfer"/>
+            </FlowNode>
+            <NodeConnection id="10" version="1.2">
+                <SourceNode id="1"/>
+                <TargetNode id="6"/>
+                <Property name="Connection.SourceObjectID" value="3"/>
+                <Property name="Connection.TargetObjectID" value="6"/>
+            </NodeConnection>
+            <NodeConnection id="17" version="1.2">
+                <SourceNode id="6"/>
+                <TargetNode id="13"/>
+                <Property name="Connection.SourceObjectID" value="9"/>
+                <Property name="Connection.TargetObjectID" value="13"/>
+            </NodeConnection>
+            <NodeConnection id="18" version="1.2">
+                <SourceNode id="13"/>
+                <TargetNode id="11"/>
+                <Property name="Connection.SourceObjectID" value="16"/>
+                <Property name="Connection.TargetObjectID" value="11"/>
+            </NodeConnection>
+            <NodeConnection id="39" version="1.2">
+                <SourceNode id="19"/>
+                <TargetNode id="38"/>
+                <Property name="Connection.SourceObjectID" value="27"/>
+                <Property name="Connection.TargetObjectID" value="38"/>
+            </NodeConnection>
+            <NodeConnection id="41" version="1.2">
+                <SourceNode id="19"/>
+                <TargetNode id="40"/>
+                <Property name="Connection.SourceObjectID" value="29"/>
+                <Property name="Connection.TargetObjectID" value="40"/>
+            </NodeConnection>
+            <NodeConnection id="43" version="1.2">
+                <SourceNode id="19"/>
+                <TargetNode id="42"/>
+                <Property name="Connection.SourceObjectID" value="31"/>
+                <Property name="Connection.TargetObjectID" value="42"/>
+            </NodeConnection>
+            <NodeConnection id="45" version="1.2">
+                <SourceNode id="19"/>
+                <TargetNode id="44"/>
+                <Property name="Connection.SourceObjectID" value="33"/>
+                <Property name="Connection.TargetObjectID" value="44"/>
+            </NodeConnection>
+            <NodeConnection id="47" version="1.2">
+                <SourceNode id="19"/>
+                <TargetNode id="46"/>
+                <Property name="Connection.SourceObjectID" value="35"/>
+                <Property name="Connection.TargetObjectID" value="46"/>
+            </NodeConnection>
+            <NodeConnection id="49" version="1.2">
+                <SourceNode id="19"/>
+                <TargetNode id="48"/>
+                <Property name="Connection.SourceObjectID" value="37"/>
+                <Property name="Connection.TargetObjectID" value="48"/>
+            </NodeConnection>
+        </FlowGraph>
+        <ProjectEventTypes/>
+    </ApplicationFlow>
+</AppFlowDoc>

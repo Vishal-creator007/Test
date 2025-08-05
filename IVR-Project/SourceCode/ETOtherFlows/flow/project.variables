@@ -1,0 +1,986 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<projectvariables>
+    <variable factoryID="" name="AccountDetails:CardNumber" owner="" type="" value="111111111" version="1.0"/>
+    <variable factoryID="" name="AgentTransfer" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.ui.blindTransfer" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="API_Status" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="APIValues:APIId" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="APIValues:APITimeout" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="APIValues:EndPointURL" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="APIValues:FailureMessage" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="APIValues:FailureMessageNextNode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="APIValues:Input" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="APIValues:InputHeaders" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="APIValues:Output" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="APIValues:OutputHeaders" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="APIValues:RequestType" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="APIValues:SuccessMessage" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="APIValues:SuccessMessageNextNode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="AppInstance" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="CCAccess" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="CDRFlag" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="ChangeSubInfo:RetCode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="ChangeSubInfo:RetMsg" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="ChangeSubInfo:RspTime" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="ChangeSubInfo:StatusCode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="ChangeSubInfo:StatusDescription" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="CheckNumber:AGENTNAME" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="CheckNumber:AGENTNUMBER" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="CheckNumber:REMARKS" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="CheckNumber:SNO" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:ClosedMessage" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:DefaultLanguage" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:EndCallAnn" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:InterDigitTimeOut" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:Language" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:LanguageCode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:MaxNoInputTries" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:MaxNoMatchTries" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:NextNode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:NoInputPrompt" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:NoMatchPrompt" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:OriginTimeZone" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:RetryCumulativeFlag" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:TRANSFER555AGENT" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:TRANSFER980INTER_AGENT" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:Transfer994" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:Transfer994Agent" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:Transfer994DNIS" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:TransferMessage" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:TransferMessageFlag" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:TransferVDN" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:TriesExceedPrompt" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:WorkDays" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:WorkingHoursCheck" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Config:WorkTime" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="date:audio" owner="com.avaya.sce.core" type="com.avaya.sce.core.date" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="date:dayofmonth" owner="com.avaya.sce.core" type="com.avaya.sce.core.date" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="date:dayofweek" owner="com.avaya.sce.core" type="com.avaya.sce.core.date" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="date:dayofweeknum" owner="com.avaya.sce.core" type="com.avaya.sce.core.date" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="date:dayofyear" owner="com.avaya.sce.core" type="com.avaya.sce.core.date" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="date:month" owner="com.avaya.sce.core" type="com.avaya.sce.core.date" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="date:monthinyear" owner="com.avaya.sce.core" type="com.avaya.sce.core.date" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="date:year" owner="com.avaya.sce.core" type="com.avaya.sce.core.date" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="dbInsertCallHistory:APPNAME" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="dbInsertCallHistory:APPSERVER" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="dbInsertCallHistory:CALLDURATION" owner="" type="" value="NA" version="1.0"/>
+    <variable factoryID="" name="dbInsertCallHistory:CALLENDTIME" owner="" type="" value="NA" version="1.0"/>
+    <variable factoryID="" name="dbInsertCallHistory:CALLSTARTTIME" owner="" type="" value="NA" version="1.0"/>
+    <variable factoryID="" name="dbInsertCallHistory:CLI" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="dbInsertCallHistory:DISCONNECT_REASON" owner="" type="" value="NA" version="1.0"/>
+    <variable factoryID="" name="dbInsertCallHistory:DNIS" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="dbInsertCallHistory:EXIT_LOCATION" owner="" type="" value="NA" version="1.0"/>
+    <variable factoryID="" name="dbInsertCallHistory:MENU_ID" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="dbInsertCallHistory:PREFERRED_LANGUAGE" owner="" type="" value="NA" version="1.0"/>
+    <variable factoryID="" name="dbInsertCallHistory:SERVICENAME" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="dbInsertCallHistory:SESSIONID" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="dbInsertCallHistory:SKILLNAME" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="dbInsertCallHistory:TRANSFER_NUMBER" owner="" type="" value="NA" version="1.0"/>
+    <variable factoryID="" name="dbInsertCallHistory:UCID" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="dbinsertTransactionHistory:APPNAME" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="dbinsertTransactionHistory:DURATION" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="dbinsertTransactionHistory:ENDTIME" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="dbinsertTransactionHistory:REQUEST" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="dbinsertTransactionHistory:RESPONSE" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="dbinsertTransactionHistory:RESPONSECODE" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="dbinsertTransactionHistory:RESPONSEMESSAGE" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="dbinsertTransactionHistory:SERVICENAME" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="dbinsertTransactionHistory:SERVICEURL" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="dbinsertTransactionHistory:STARTTIME" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="dbinsertTransactionHistory:STATUS" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="ddLastException:errorcode" owner="com.avaya.sce.core" type="com.avaya.sce.core.lastException" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="ddLastException:message" owner="com.avaya.sce.core" type="com.avaya.sce.core.lastException" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="ddLastException:object" owner="com.avaya.sce.core" type="com.avaya.sce.core.lastException" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="ddLastException:stacktrace" owner="com.avaya.sce.core" type="com.avaya.sce.core.lastException" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="ddLastException:type" owner="com.avaya.sce.core" type="com.avaya.sce.core.lastException" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="DynamicMenu:AgentID" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="DynamicMenu:BargeIn" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="DynamicMenu:Grammar" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="DynamicMenu:GrammarType" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="DynamicMenu:MenuDescription" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="DynamicMenu:MenuID" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="DynamicMenu:MenuNextNode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="DynamicMenu:NoInputNextNode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="DynamicMenu:NoInputPrompt" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="DynamicMenu:NoMatchNextNode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="DynamicMenu:NoMatchPrompt" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="DynamicMenu:Prompts" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="DynamicMenu:Retry" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="DynamicMenu:TimeOut" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetCustomer:BranchName" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetCustomer:Customer_Category" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetCustomer:CustomerCode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetCustomer:CustomerLanguage" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetCustomer:CustomerLevel" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetCustomer:CustomerSubCategory" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetCustomer:CustomerType" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetCustomer:Employee_ID" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetCustomer:FirstName" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetCustomer:Gender" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetCustomer:LastName" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetCustomer:MiddleName" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetCustomer:Nationality" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetCustomer:RetCode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetCustomer:RetMsg" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetCustomer:StatusCode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetCustomer:StatusDescription" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetSubInfoCount" owner="" type="" value="1" version="1.0"/>
+    <variable factoryID="" name="GetSubscriberInfo:CallCenterAccess" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetSubscriberInfo:langaugeCode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetSubscriberInfo:RetCode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetSubscriberInfo:RetMsg" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetSubscriberInfo:Status" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetSubscriberInfo:StatusCode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetSubscriberInfo:StatusDescription" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetSubscriberInfo:SubscriberType" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetSubscriberInfoShareHolder:CallCenterAccess" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetSubscriberInfoShareHolder:langaugeCode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetSubscriberInfoShareHolder:Response" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetSubscriberInfoShareHolder:RetCode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetSubscriberInfoShareHolder:RetMsg" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetSubscriberInfoShareHolder:Status" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetSubscriberInfoShareHolder:StatusCode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetSubscriberInfoShareHolder:StatusDescription" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetSubscriberInfoShareHolder:SubscriberType" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="GetSubscriberInfoShareHolder:untitled" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:Ani" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:audioLocation" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:BnFlatFile" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:CallHistoryFlatFileHeader" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:CallHistoryFlatFilePath" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:CallHistoryURL" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:CustomerInfoCustomerLevel" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:CustomerInfoCustomerType" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:enableAppTraces" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:EndPointURL" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:FlatFileObject" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:flatFilePath" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:GetCustomerInfoFlag" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:INTANIspan" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:PrefixToRemove" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:RestrictedFlag" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:standardAudioLocation" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:TransactionHistoryFlatFileHeader" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:TransactionHistoryFlatFilePath" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="globalProperties:TransactionHistoryURL" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="HOPStatus" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="InternationalCustomer" owner="" type="" value="false" version="1.0"/>
+    <variable factoryID="" name="ivrtype" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="languagecode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="lastNineDigits" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="MnuVerification:confidence" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.menu" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="MnuVerification:inputmode" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.menu" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="MnuVerification:interpretation" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.menu" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="MnuVerification:noinputcount" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.menu" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="MnuVerification:nomatchcount" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.menu" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="MnuVerification:utterance" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.menu" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="MnuVerification:value" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.menu" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="NextKeyword" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="NextKeyWordKeys:ANN" owner="" type="" value="ANN" version="1.0"/>
+    <variable factoryID="" name="NextKeyWordKeys:API" owner="" type="" value="API" version="1.0"/>
+    <variable factoryID="" name="NextKeyWordKeys:AT" owner="" type="" value="AT" version="1.0"/>
+    <variable factoryID="" name="NextKeyWordKeys:NM" owner="" type="" value="NM" version="1.0"/>
+    <variable factoryID="" name="NextKeyWordKeys:SF" owner="" type="" value="SF" version="1.0"/>
+    <variable factoryID="" name="NextNode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph0" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph1" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph10" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph11" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph12" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph13" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph14" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph15" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph16" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph17" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph18" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph19" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph2" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph20" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph21" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph22" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph23" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph24" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph25" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph26" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph27" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph28" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph29" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph3" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph30" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph4" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph5" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph6" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph7" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph8" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="phrase:ph9" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="PlayCollectVerificationCode:confidence" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.field" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="PlayCollectVerificationCode:inputmode" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.field" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="PlayCollectVerificationCode:interpretation" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.field" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="PlayCollectVerificationCode:noinputcount" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.field" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="PlayCollectVerificationCode:nomatchcount" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.field" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="PlayCollectVerificationCode:utterance" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.field" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="PlayCollectVerificationCode:value" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.field" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="PreferredLanguage" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="PrmptDynamicMenu:confidence" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.field" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="PrmptDynamicMenu:inputmode" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.field" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="PrmptDynamicMenu:interpretation" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.field" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="PrmptDynamicMenu:noinputcount" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.field" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="PrmptDynamicMenu:nomatchcount" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.field" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="PrmptDynamicMenu:utterance" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.field" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="PrmptDynamicMenu:value" owner="com.avaya.sce.callflow" type="com.avaya.sce.callflow.field" value="" version="1.0">
+        <editpolicies>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="redirectinfo:presentationinfo" owner="com.avaya.sce.core" type="com.avaya.sce.core.redirect" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="redirectinfo:reason" owner="com.avaya.sce.core" type="com.avaya.sce.core.redirect" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="redirectinfo:screeninginfo" owner="com.avaya.sce.core" type="com.avaya.sce.core.redirect" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="redirectinfo:uri" owner="com.avaya.sce.core" type="com.avaya.sce.core.redirect" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="RequestTime" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="RestrictStatus" owner="" type="" value="false" version="1.0"/>
+    <variable factoryID="" name="Result" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Retry:currentNiTry" owner="" type="" value="0" version="1.0"/>
+    <variable factoryID="" name="Retry:currentNmTry" owner="" type="" value="0" version="1.0"/>
+    <variable factoryID="" name="Retry:currentRepeat" owner="" type="" value="0" version="1.0"/>
+    <variable factoryID="" name="Retry:currentTry" owner="" type="" value="0" version="1.0"/>
+    <variable factoryID="" name="Retry:eventType" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Retry:maxNITries" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Retry:maxNMTries" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Retry:maxTries" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Retry:OutEventType" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="SelectedLanguage" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="session:aai" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:ani" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:calltag" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:channel" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:channeltype" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:conversefirst" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:conversesecond" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:currentlanguage" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:dnis" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:exitCustomerId" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="true"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:exitInfo1" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="true"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:exitInfo2" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="true"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:exitParentId" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="true"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:exitPreferredPath" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="true"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:exitReason" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="true"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:exitTopic" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="true"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:lasterror" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:mediatype" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:protocolname" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:protocolversion" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:sessionid" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:sessionlabel" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="true"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:sharedmode" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:ucid" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:uui" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:videobitrate" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:videocodec" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:videoenabled" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:videofarfmtp" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:videoformat" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:videofps" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:videoheight" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:videonearfmtp" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:videowidth" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:vpcalledextension" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:vpconverseondata" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:vpcoveragereason" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:vpcoveragetype" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:vprdnis" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="session:vpreporturl" owner="com.avaya.sce.core" type="com.avaya.sce.core.session" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="false"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="shareduui:id" owner="com.avaya.sce.core" type="com.avaya.sce.core.shareduui" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="shareduui:value" owner="com.avaya.sce.core" type="com.avaya.sce.core.shareduui" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="SimActivation:RetCode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="SimActivation:RetMsg" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="SimActivation:StatusCode" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="SimActivation:StatusDescription" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="SMSPROP:CertificateKey" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="SMSPROP:CERTIFICATEPATH" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="SMSPROP:From" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="SMSPROP:SMSUrl" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="time:audio" owner="com.avaya.sce.core" type="com.avaya.sce.core.time" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="time:hour" owner="com.avaya.sce.core" type="com.avaya.sce.core.time" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="time:millisecond" owner="com.avaya.sce.core" type="com.avaya.sce.core.time" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="time:minute" owner="com.avaya.sce.core" type="com.avaya.sce.core.time" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="time:second" owner="com.avaya.sce.core" type="com.avaya.sce.core.time" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="time:timezone" owner="com.avaya.sce.core" type="com.avaya.sce.core.time" value="" version="1.0">
+        <editpolicies>
+            <policy name="valuesettable" value="false"/>
+            <policy name="opaque" value="true"/>
+            <policy name="appendable" value="false"/>
+            <policy name="deleteable" value="false"/>
+            <policy name="renameable" value="false"/>
+        </editpolicies>
+    </variable>
+    <variable factoryID="" name="TransactionId" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="TransferVDN" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="UUIData:UUIField" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="ValidateLength" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Verification:v1" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Verification:v2" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Verification:v3" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="Verification:v4" owner="" type="" value="" version="1.0"/>
+    <variable factoryID="" name="VerificationCode" owner="" type="" value="" version="1.0"/>
+</projectvariables>

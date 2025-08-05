@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<DbOp version="1.0">
+    <Datasource name="ETDB"/>
+    <DbObject name="dbo.callhistory" returntype="-1" selectall="false" type="table">
+        <DbObjectParam datatype="12" field="APPNAME" function="" name="str_app_name" sqltype="" tablename="callhistory" type="" typename="VARCHAR" variable="dbInsertCallHistory"/>
+        <DbObjectParam datatype="12" field="UCID" function="" name="str_ucid" sqltype="" tablename="callhistory" type="" typename="VARCHAR" variable="dbInsertCallHistory"/>
+        <DbObjectParam datatype="12" field="DNIS" function="" name="str_dnis" sqltype="" tablename="callhistory" type="" typename="VARCHAR" variable="dbInsertCallHistory"/>
+        <DbObjectParam datatype="12" field="CLI" function="" name="str_cli" sqltype="" tablename="callhistory" type="" typename="VARCHAR" variable="dbInsertCallHistory"/>
+        <DbObjectParam datatype="12" field="DISCONNECT_REASON" function="" name="str_callend_reason" sqltype="" tablename="callhistory" type="" typename="VARCHAR" variable="dbInsertCallHistory"/>
+        <DbObjectParam datatype="93" field="CALLSTARTTIME" function="" name="dt_start_time" sqltype="" tablename="callhistory" type="" typename="TIMESTAMP" variable="dbInsertCallHistory"/>
+        <DbObjectParam datatype="93" field="CALLENDTIME" function="" name="dt_end_time" sqltype="" tablename="callhistory" type="" typename="TIMESTAMP" variable="dbInsertCallHistory"/>
+        <DbObjectParam datatype="12" field="CALLDURATION" function="" name="str_call_duration" sqltype="" tablename="callhistory" type="" typename="VARCHAR" variable="dbInsertCallHistory"/>
+        <DbObjectParam datatype="12" field="EXIT_LOCATION" function="" name="str_exit_location" sqltype="" tablename="callhistory" type="" typename="VARCHAR" variable="dbInsertCallHistory"/>
+        <DbObjectParam datatype="12" field="MENU_ID" function="" name="str_menu_traverse_path" sqltype="" tablename="callhistory" type="" typename="VARCHAR" variable="dbInsertCallHistory"/>
+        <DbObjectParam datatype="12" field="TRANSFER_NUMBER" function="" name="str_transfer_vdn" sqltype="" tablename="callhistory" type="" typename="VARCHAR" variable="dbInsertCallHistory"/>
+        <DbObjectParam datatype="12" field="PREFERRED_LANGUAGE" function="" name="str_preffered_language" sqltype="" tablename="callhistory" type="" typename="VARCHAR" variable="dbInsertCallHistory"/>
+        <DbObjectParam datatype="12" field="SESSIONID" function="" name="str_mpp_sessionid" sqltype="" tablename="callhistory" type="" typename="VARCHAR" variable="dbInsertCallHistory"/>
+        <DbObjectParam datatype="12" field="SKILLNAME" function="" name="str_skill_name" sqltype="" tablename="callhistory" type="" typename="VARCHAR" variable="dbInsertCallHistory"/>
+        <DbObjectParam datatype="12" field="APPSERVER" function="" name="str_appserver" sqltype="" tablename="callhistory" type="" typename="VARCHAR" variable="dbInsertCallHistory"/>
+        <DbObjectParam datatype="12" field="CustomerLevel" function="" name="str_customer_level" sqltype="" tablename="callhistory" type="" typename="VARCHAR" variable="GetCustomer"/>
+        <DbObjectParam datatype="12" field="CustomerType" function="" name="str_customer_type" sqltype="" tablename="callhistory" type="" typename="VARCHAR" variable="GetCustomer"/>
+    </DbObject>
+    <Operation name="Add"/>
+    <Clause>
+        <Where/>
+    </Clause>
+    <Clause>
+        <Order/>
+    </Clause>
+    <SQLQuery>INSERT INTO dbo.callhistory ( str_app_name, str_ucid, str_dnis, str_cli, str_callend_reason, dt_start_time, dt_end_time, str_call_duration, str_exit_location, str_menu_traverse_path, str_transfer_vdn, str_preffered_language, str_mpp_sessionid, str_skill_name, str_appserver, str_customer_level, str_customer_type ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ? )</SQLQuery>
+</DbOp>

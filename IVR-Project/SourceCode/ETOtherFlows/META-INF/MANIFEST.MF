@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Ant-Version: Apache Ant 1.10.7
+Created-By: 1.8.0_333-b02 (Oracle Corporation)
+Built-By: Avaya Orchestration Designer
+Built-On: 2024-SEP-03  04:40:03 PM
+dd-apptype: vxml
+dd-version-runtimeCommon: 08.00.22.01
+dd-version-runtime: 08.00.22.01
+dd-ide-version: 8.0.0.2201
+

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<DbOp version="1.0">
+    <Datasource name="ETDB"/>
+    <DbObject name="dbo.CheckCustomer" returntype="-1" selectall="false" type="table">
+        <DbObjectParam datatype="4" field="SNO" function="" name="SNO" sqltype="" tablename="CheckCustomer" type="" typename="INTEGER" variable="CheckNumber"/>
+        <DbObjectParam datatype="12" field="AGENTNAME" function="" name="AgentName" sqltype="" tablename="CheckCustomer" type="" typename="VARCHAR" variable="CheckNumber"/>
+        <DbObjectParam datatype="12" field="AGENTNUMBER" function="" name="AgentNumber" sqltype="" tablename="CheckCustomer" type="" typename="VARCHAR" variable="CheckNumber"/>
+        <DbObjectParam datatype="12" field="REMARKS" function="" name="Remarks" sqltype="" tablename="CheckCustomer" type="" typename="VARCHAR" variable="CheckNumber"/>
+    </DbObject>
+    <Operation name="Query">
+        <Qualifier name="distinct" value="false"/>
+    </Operation>
+    <Clause>
+        <Where>
+            <Condition name="Simple" type="Simple">
+                <Operand datatype="12" name="AgentNumber" tablename="dbo.CheckCustomer" type="column" typename="nvarchar"/>
+                <Operator type="Comparison" value="="/>
+                <Operand datatype="12" field="" name="lastNineDigits" type="variable" typename=""/>
+            </Condition>
+        </Where>
+    </Clause>
+    <Clause>
+        <Order/>
+    </Clause>
+    <SQLQuery>SELECT CheckCustomer.SNO, CheckCustomer.AgentName, CheckCustomer.AgentNumber, CheckCustomer.Remarks FROM dbo.CheckCustomer WHERE  ( CheckCustomer.AgentNumber = ? )</SQLQuery>
+</DbOp>
